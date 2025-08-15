@@ -1,0 +1,30 @@
+/* Demo Image Container */
+.demo-image-container {
+  margin: 2rem 4rem;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.demo-image {
+  width: 100vw;
+  height: auto;
+  display: block;
+  border-radius: 0;
+  max-width: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .demo-image-container {
+    margin-left: -2rem;
+    margin-right: -2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .demo-image-container {
+    margin-left: -1rem;
+    margin-right: -1rem;
+  }
+}

@@ -1,0 +1,269 @@
+.breadcrumb-bar {
+  position: relative;
+  top: 0; /* Position directly below navbar */
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: rgba(19, 20, 21, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(26, 28, 29, 0.3);
+  /* Remove shadow to make it look connected */
+  /* box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); */
+  /* Add entrance animation */
+  animation: breadcrumbEntrance 0.4s ease-out 0.2s both;
+}
+
+@keyframes breadcrumbEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Wrapper to isolate from parent transforms */
+.breadcrumb-wrapper {
+  position: fixed;
+  top: 72px; /* Position right below navbar */
+  left: 0;
+  right: 0;
+  z-index: 999;
+  /* Create new stacking context */
+  transform: translateZ(0);
+  /* Prevent inheritance of any transforms */
+  isolation: isolate;
+}
+
+.breadcrumb-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.breadcrumb-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  gap: 2rem;
+}
+
+/* Breadcrumb Section */
+.breadcrumb-section {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0; /* Allow text truncation */
+}
+
+.breadcrumb-item {
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb-link {
+  color: rgb(155, 161, 165);
+  text-decoration: none;
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.breadcrumb-link:hover {
+  color: rgb(255, 255, 255);
+}
+
+.breadcrumb-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(81, 86, 90);
+}
+
+.breadcrumb-text {
+  color: rgb(155, 161, 165);
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+
+.breadcrumb-item.current .breadcrumb-text {
+  color: rgb(255, 255, 255);
+}
+
+/* Actions Section */
+.actions-section {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: rgb(34, 36, 38);
+  color: rgb(255, 255, 255);
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  overflow: hidden;
+}
+
+.action-btn:hover {
+  background: rgb(45, 47, 49);
+  transform: translateY(-1px);
+}
+
+.action-btn:active {
+  transform: translateY(0);
+}
+
+.btn-bg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+.btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.btn-text {
+  white-space: nowrap;
+}
+
+/* Specific button styles */
+.view-demo-btn {
+  background: rgb(34, 36, 38);
+}
+
+.view-demo-btn:hover {
+  background: rgb(45, 47, 49);
+}
+
+.copy-btn {
+  background: rgb(34, 36, 38);
+}
+
+.copy-btn:hover {
+  background: rgb(45, 47, 49);
+}
+
+.remix-btn {
+  background: rgb(32, 96, 223);
+}
+
+.remix-btn:hover {
+  background: rgb(30, 86, 200);
+  box-shadow: 0 4px 12px rgba(32, 96, 223, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .breadcrumb-container {
+    padding: 0 1.5rem;
+  }
+  
+  .breadcrumb-content {
+    gap: 1rem;
+  }
+  
+  .actions-section {
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .breadcrumb-wrapper {
+    top: 64px; /* Adjust for smaller navbar */
+  }
+  
+  .breadcrumb-content {
+    height: 48px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+  }
+  
+  .breadcrumb-section {
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  .breadcrumb-text {
+    max-width: 200px;
+  }
+  
+  .actions-section {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .action-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 13px;
+  }
+  
+  .btn-text {
+    display: none; /* Hide text on mobile, show only icons */
+  }
+  
+  .action-btn {
+    padding: 0.4rem;
+    min-width: 36px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .breadcrumb-wrapper {
+    top: 60px;
+  }
+  
+  .breadcrumb-container {
+    padding: 0 1rem;
+  }
+  
+  .breadcrumb-content {
+    height: 44px;
+  }
+  
+  .action-btn {
+    padding: 0.3rem;
+    min-width: 32px;
+  }
+}
+
+/* Animation for mobile menu (future enhancement) */
+@media (max-width: 768px) {
+  .breadcrumb-bar {
+    /* Add mobile-specific styles if needed */
+  }
+}

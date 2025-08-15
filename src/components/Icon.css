@@ -1,0 +1,75 @@
+.icon-container {
+  position: relative;
+  display: inline-block;
+}
+
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgb(19, 20, 21) 0%, rgba(19, 20, 21, 0) 100%);
+  border: 1px solid rgb(39, 43, 45);
+  border-radius: 100px;
+  box-shadow: 0px 0px 0px 1px rgb(39, 43, 45), 0px 0px 10px 2px rgba(5, 5, 5, 0.4);
+  color: rgb(155, 161, 165);
+  transition: all 0.2s ease;
+}
+
+.icon-wrapper svg {
+  width: 100%;
+  height: 100%;
+}
+
+.icon-preview {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 0.5rem;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.icon-container:hover .icon-preview {
+  opacity: 1;
+}
+
+.icon-preview span {
+  background-color: rgb(255, 255, 255);
+  border-radius: 100px;
+  box-shadow: rgba(5, 5, 5, 0.2) 0px 2px 8px 0px;
+  padding: 0.5rem 1rem;
+  font-family: "SuisseIntl-Book-WebS ¶", "SuisseIntl-Book-WebS ¶ Placeholder", sans-serif;
+  font-size: 12px;
+  color: rgb(5, 5, 5);
+  white-space: nowrap;
+}
+
+/* Badge variant for category badges */
+.icon-container.badge {
+  background: linear-gradient(180deg, rgb(19, 20, 21) 0%, rgba(19, 20, 21, 0) 100%);
+  border: 1px solid rgb(39, 43, 45);
+  border-radius: 1000px;
+  box-shadow: 0px 0px 0px 1px rgb(39, 43, 45), 0px 0px 10px 2px rgba(5, 5, 5, 0.4);
+  padding: 0.25rem 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon-container.badge .icon-wrapper {
+  background: none;
+  border: none;
+  box-shadow: none;
+  width: 16px;
+  height: 16px;
+}
+
+.icon-container.badge::after {
+  content: attr(data-text);
+  font-family: "SuisseIntl-Book-WebS ¶", "SuisseIntl-Book-WebS ¶ Placeholder", sans-serif;
+  font-size: 12px;
+  color: rgb(155, 161, 165);
+}

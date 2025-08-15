@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #1a1a1a;
+  /* Ensure App stays below header */
+  position: relative;
+  z-index: 0;
+  /* Remove any top margin */
+  margin-top: 0;
+}
+
+/* Add a background wrapper */
+.App::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  z-index: -1;
+}
+
+.container {
+  /* max-width: 1200px; */
+  margin: 0 auto;
+  padding-top: 12rem;
+  /* Ensure content is properly positioned below header */
+  position: relative;
+  z-index: 1;
+}
+
+.header {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: white;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  /* Ensure title is properly positioned */
+  position: relative;
+  z-index: 1;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #a0a0a0;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+
+.keys-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 4rem 0;
+  flex-wrap: wrap;
+}
+
+.key-button {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  cursor: pointer;
+  position: relative;
+  background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.key-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(0,0,0,0.1));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.key-button:hover::before {
+  opacity: 1;
+}
+
+.key-button.pressed {
+  transform: translateY(2px);
+  background: linear-gradient(145deg, #1a1a1a, #2a2a2a);
+}
+
+.key-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .App {
+    padding-top: 140px; /* Increased padding for mobile */
+  }
+  
+  .container {
+    padding: 1rem;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .keys-container {
+    gap: 1rem;
+  }
+  
+  .key-button {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .demo-keys {
+    gap: 1.5rem;
+  }
+  
+  .about-section {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .App {
+    padding-top: 130px; /* Increased padding for small mobile */
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .keys-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .demo-keys {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,0 +1,265 @@
+/* Introduction Component */
+.introduction {
+  z-index: 1;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 5rem;
+}
+
+.date-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.date-container {
+  display: flex;
+  align-items: center;
+}
+
+.date-text {
+  font-size: 12px;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+  color: grey;
+  line-height: 1em;
+}
+
+.info-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.category {
+  display: flex;
+  align-items: center;
+}
+
+.component-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(180deg, rgb(19, 20, 21) 0%, rgba(19, 20, 21, 0) 100%);
+  border: 1px solid rgb(39, 43, 45);
+  border-radius: 1000px;
+  box-shadow: 0px 0px 0px 1px rgb(39, 43, 45), 0px 0px 10px 2px rgba(5, 5, 5, 0.4);
+}
+
+
+
+.badge-text {
+  font-size: 14px;
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  color: grey;
+  font-weight: 500;
+}
+
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(180deg, rgb(19, 20, 21) 0%, rgba(19, 20, 21, 0) 100%);
+  border: 1px solid rgb(39, 43, 45);
+  border-radius: 100px;
+  box-shadow: 0px 0px 0px 1px rgb(39, 43, 45), 0px 0px 10px 2px rgba(5, 5, 5, 0.4);
+}
+
+
+
+.heading-description {
+  margin-bottom: 2rem;
+}
+
+
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  z-index: 1;
+}
+
+.description {
+  font-size: 1.2rem;
+  color: grey;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.description a {
+  color: white;
+  text-decoration: none;
+}
+
+.description a:hover {
+  color: inherit;
+}
+
+.posted-by {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profiles {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.profile-helper {
+  display: flex;
+  align-items: center;
+}
+
+.profile-link {
+  display: block;
+  border-radius: 36px;
+  box-shadow: 0px 0px 0px 4px rgb(5, 5, 5);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.profile-link:hover {
+  transform: scale(1.05);
+}
+
+.profile-image {
+  width: 36px;
+  height: 36px;
+  border-radius: 36px;
+  overflow: hidden;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.creator-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.created-by {
+  font-size: 12px;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 0;
+  line-height: 1em;
+}
+
+.creators {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.creator-name a {
+  font-size: 12px;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  line-height: 1em;
+}
+
+.creator-name a:hover {
+  color: rgb(0, 153, 255);
+}
+
+.creator-separator {
+  font-size: 12px;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+  color: rgb(255, 255, 255);
+  line-height: 1em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .date-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .info-section {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+  }
+  
+  .posted-by {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .profiles {
+    gap: 0.75rem;
+  }
+  
+  .component-badge {
+    padding: 0.4rem 0.8rem;
+  }
+  
+  .badge-text {
+    font-size: 12px;
+  }
+  
+  .tag {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.75rem;
+  }
+  
+  .description {
+    font-size: 0.9rem;
+  }
+  
+  .component-badge {
+    padding: 0.3rem 0.6rem;
+  }
+  
+  .badge-text {
+    font-size: 11px;
+  }
+  
+  .tag {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .profile-image {
+    width: 32px;
+    height: 32px;
+  }
+}

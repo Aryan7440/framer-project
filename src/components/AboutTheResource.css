@@ -1,0 +1,143 @@
+/* About The Resource Component */
+.about-the-resource {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+}
+
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 5rem;
+}
+
+.text-section {
+  margin-bottom: 3rem;
+}
+
+.text-content {
+  width: 100%;
+}
+
+.text-content h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+}
+
+.text-content h2 a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.text-content h2 a:hover {
+  color: rgb(0, 153, 255);
+}
+
+.text-content p {
+  font-size: 1.2rem;
+  color: grey;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+}
+
+.text-content code {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.9em;
+}
+
+.text-content a {
+  color: white;
+  text-decoration: none;
+}
+
+.text-content a:hover {
+  color: inherit;
+}
+
+.media-section {
+  margin-bottom: 3rem;
+}
+
+.media-content {
+  width: 100%;
+}
+
+.figure-container {
+  margin: 0;
+  padding: 0;
+}
+
+.image-border {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.component-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.image-caption {
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.image-caption p {
+  font-size: 0.9rem;
+  color: rgb(155, 161, 165);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 0 2rem;
+  }
+  
+  .text-content h2 {
+    font-size: 1.75rem;
+  }
+  
+  .text-content p {
+    font-size: 1rem;
+  }
+  
+  .about-the-resource {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-container {
+    padding: 0 1rem;
+  }
+  
+  .text-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .text-content p {
+    font-size: 0.95rem;
+  }
+  
+  .about-the-resource {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+}

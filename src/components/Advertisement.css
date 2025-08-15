@@ -1,0 +1,212 @@
+/* Advertisement Component */
+.advertisement {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+}
+
+
+
+.ad-container {
+  display: flex;
+  background-color: rgb(19, 20, 21);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.ad-left {
+  flex: 1;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ad-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.framer-navigator {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navigator-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navigator-text {
+  font-size: 14px;
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 0;
+  font-weight: 500;
+}
+
+.ad-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ad-heading {
+  font-size: 44px;
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  color: rgb(255, 255, 255);
+  margin: 0;
+  line-height: 1.25em;
+  font-weight: 500;
+}
+
+.ad-description {
+  font-size: 1.2rem;
+  color: grey;
+  margin: 0;
+  line-height: 1.6;
+  font-family: "SuisseIntl-Book-WebS", "SuisseIntl-Book-WebS Placeholder", sans-serif;
+}
+
+.ad-button-container {
+  margin-top: 1rem;
+}
+
+.ad-button {
+  display: inline-block;
+  background-color: rgb(32, 96, 223);
+  color: rgb(255, 255, 255);
+  padding: 0.75rem 1.5rem;
+  border-radius: 100px;
+  text-decoration: none;
+  font-family: "SuisseIntl-Medium-WebS", "SuisseIntl-Medium-WebS Placeholder", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.ad-button:hover {
+  background-color: rgb(30, 86, 200);
+  transform: translateY(-1px);
+}
+
+.ad-image {
+  flex: 1;
+  position: relative;
+  min-height: 400px;
+}
+
+.ad-background {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ad-portrait {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-image {
+  width: auto;
+  height: 100%;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  /* .ad-content {
+    padding: 0 2rem;
+  } */
+  
+  .ad-container {
+    flex-direction: column-reverse;
+  }
+  
+  .ad-left {
+    padding: 2rem;
+  }
+  
+  .ad-heading {
+    font-size: 2rem;
+  }
+  
+  .ad-description {
+    font-size: 1rem;
+  }
+  
+  .ad-image {
+    min-height: 300px;
+  }
+  
+  .portrait-image {
+    width: auto;
+    height: 100%;
+  }
+  
+  .ad-portrait {
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .ad-content {
+    padding: 0 1rem;
+  }
+  
+  .ad-left {
+    padding: 1.5rem;
+  }
+  
+  .ad-heading {
+    font-size: 1.75rem;
+  }
+  
+  .ad-description {
+    font-size: 0.95rem;
+  }
+  
+  .ad-image {
+    min-height: 250px;
+  }
+  
+  .portrait-image {
+    width: 120px;
+    height: 120px;
+  }
+}

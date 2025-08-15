@@ -1,0 +1,59 @@
+.recommendations {
+  margin-top: 4rem;
+  padding: 0 5rem;
+}
+
+
+.recommendations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.recommendations-title h2 {
+  font-family: "SuisseIntl-Medium-WebS ¶", "SuisseIntl-Medium-WebS ¶ Placeholder", sans-serif;
+  font-size: 28px;
+  line-height: 1.25em;
+  color: rgb(255, 255, 255);
+  margin: 0;
+}
+
+.view-all-link a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: rgb(36, 128, 255);
+  font-family: "SuisseIntl-Medium-WebS ¶", "SuisseIntl-Medium-WebS ¶ Placeholder", sans-serif;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+
+
+.recommendations-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .recommendations-content {
+    padding: 0 2rem;
+  }
+  
+  .recommendations-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .recommendations-list {
+    grid-template-columns: 1fr;
+  }
+}
